@@ -1,0 +1,24 @@
+.product-card {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+}
+
+.product-card__media {
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-card__body {
+  flex: 1;
+}
+
+.product-card__controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 8px;
+}

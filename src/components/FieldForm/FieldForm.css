@@ -1,0 +1,10 @@
+.field-form {
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.actions {
+  text-align: right;
+}

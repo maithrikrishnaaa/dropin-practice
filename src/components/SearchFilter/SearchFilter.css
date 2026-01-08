@@ -1,0 +1,4 @@
+.search-filter { display:flex; flex-direction:column; gap:12px; max-width:600px }
+.search-filter__row { display:flex }
+.search-filter__row--inline { align-items:center; justify-content:space-between }
+.search-filter__actions { display:flex; gap:8px }
